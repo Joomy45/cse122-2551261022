@@ -1,0 +1,32 @@
+body {
+    background-color: #FFFDE7;
+}
+
+h1 {
+    color: #D40000;
+    background-color: #FFD9E6;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* Kiểu chung cho mọi câu thơ */
+.cau {
+    font-size: 25px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Màu chữ */
+.xanh {
+    color: #0033CC;
+}
+
+.do {
+    color: #D40000;
+}
+
+hr {
+    width: 55%;
+    margin: 0 auto;          /* căn giữa */
+    border: 1px solid #0033CC;
+}
