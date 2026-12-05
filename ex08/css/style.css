@@ -1,0 +1,60 @@
+.head {
+    color: #1668C1;
+    padding-bottom:15px;
+    border-bottom: 3px solid #1668C1;
+    font-size: 41px;
+    margin-bottom: 0px;
+}
+.main {
+    display: flex;
+    flex-direction: row;
+    min-height: 1500px;
+}
+.L {
+    width: 17%;
+    background-color:rgb(242, 247, 254);
+    margin-top: 0px;
+}
+.R {
+    width: 83%;
+}
+.CM {
+    text-transform:uppercase;
+    font-size: 17px;
+    font-weight: 100;
+    color: gray;
+    margin: 15px 30px 7px 7px;
+    padding-left: 27px;
+}
+
+.nd {
+    color:#1668C1;
+    font-size: 21px;
+    padding-left: 25px;
+}
+.h {
+    color: white;
+    background-color:#1668C1;
+    padding:14px;
+    margin:25px;
+    border-radius: 15px;
+}
+.hh {
+    color:#1668C1;
+    margin: 15px 0px 0px 23px;
+    font-size: 23px;
+}
+.dt {
+    font-size: 20px;
+    margin: 5px 0px 0px 23px;
+}
+.di {
+    min-height: 255px;
+}
+.anh {
+    float: right;
+    border-radius:12%;
+    margin: 15px 23px 15px 23px;
+    width: 19%;
+    height: auto;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai 10</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="font-family:Arial, sans-serif; background-color: rgb(231, 229, 229)">
+    <div class="main">
+        <div class="UP">
+            <h1 class="tt_c">Liên hệ với chúng tôi</h1>
+            <p class="tt_p">Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
+        </div>
+        <div class="DOWN">
+            <form action="xu-li" method="post">
+                <table class="tb">
+                    <tr class="th">
+                        <th class="h">Họ và tên</th>
+                        <th class="h">Email</th>
+                    </tr>
+                    <tr class="td">
+                        <td>
+                            <input class="d" type="text" name="ten" placeholder="Nhập tên..." required>
+                        </td>
+                        <td>
+                            <input class="d" type="email" name="email" placeholder="Nhập email..." required>
+                        </td>
+                    </tr>
+                    <tr class="th">
+                        <th class="h">Số điện thoại</th>
+                        <th class="h">Chủ đề</th>
+                    </tr>
+                    <tr class="td">
+                        <td>
+                            <input class="d" type="text" name="sdt" placeholder="Nhập SDT..." required>
+                        </td>
+                        <td>
+                            <select class="d" name="ChuDe">
+                                <option value="">Hỏi về khóa học</option>
+                                <option value="mon1">Môn 1</option>
+                                <option value="mon2">Môn 2</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr class="th">
+                        <th class="h" colspan="2">Nội dung</th>
+                    </tr>
+                    <tr class="td text">
+                        <td colspan="2">
+                            <textarea class="d" colspan="2" rows="4" cols="200" placeholder="Nhập câu hỏi..."></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="last">
+                            <input class="l" type="checkbox" name="dongygui" value="nhanve" checked>
+                        </td>
+                        <td class="last">
+                            <p class="l" style="font-size:17px">Tôi đồng ý nhận email phản hồi</p>
+                        </td>
+                    </tr>
+                </table>
+                <button type="submit" id="gui">Gửi liên hệ</button>
+                <button type="reset" id="xoa">Nhập lại</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

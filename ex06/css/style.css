@@ -1,0 +1,54 @@
+body {
+    background-color: #e4d7c4;
+}
+
+.page-title {
+    color: #e65100;
+    font-size: 45px;
+    text-align: center;
+    margin-left: 99px;
+}
+
+.side-img {
+    float: left;
+    margin-left: 35px;
+    margin-right: 35px;
+}
+
+.food-table {
+    font-size: 32px;
+    background-color: #fdf8ef;
+    border-spacing: 0;
+}
+
+.food-table thead tr {
+    color: #ffffff;
+    background-color: #e65100;
+}
+
+.food-table th {
+    text-align: left;
+    border-bottom: 2px solid #e0d6c2;
+}
+
+.food-table td {
+    height: 57px;
+    border-bottom: 2px solid #e0d6c2;
+}
+
+.food-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.food-table tbody tr:nth-child(even) {
+    background-color: #fdf8ef;
+}
+
+.food-table .col-stt {
+    width: 127px;
+    text-align: center;
+}
+
+.food-table td:nth-child(2) {
+    width: 599px;
+}

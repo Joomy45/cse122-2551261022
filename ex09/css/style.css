@@ -1,0 +1,92 @@
+.mai {
+    display: flex;
+    height: 725px;
+    margin: 35px 25px 35px 25px;
+    border-radius: 25px;
+    overflow: hidden; /* cần dòng này để các phần bị bo góc ở bên trong sẽ bị bỏ đi chữ không gây chèn. */
+}
+.L {
+    width: 33%;
+    background: linear-gradient(to bottom,#1565C0,#0d3f7a);
+}
+.R {
+    background-color: #FFFFFF;
+    width: 67%;
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+.avatar {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    color:#1565C0;
+    background-color: white;
+    width:175px;
+    height:175px;
+    border-radius:50%;
+
+    margin: 40px auto;
+}
+.Iavatar {
+    font-size: 75px;
+    margin: 0px;
+}
+.col {
+    color:white;
+}
+.cen {
+    text-align:center;
+}
+.k {
+    font-size: 29px;
+
+    margin-top: 3px;
+}
+.d {
+    margin-top: 27px;
+
+    font-size: 19px;
+
+    margin-left: 27px;
+}
+.name {
+    font-weight: bold;
+    font-size: 41px;
+
+    margin-bottom: 0px;
+}
+.tt {
+    color: #1565C0;
+    font-size: 27px;
+    margin-bottom: 0px;
+    margin-top: 65px;
+}
+
+.dt {
+    font-size: 19px;
+    line-height: 1.7;
+}
+
+.ta {
+    margin-top: 23px;
+    display: flex;
+    gap: 23px;
+}
+.ta span {
+    background-color: #e3f0ff;
+    color: #1565C0;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 23px;
+}
+
+.a {
+    margin-top: 25px;
+}
+.a a {
+    font-size: 19px;
+    color: #1565C0;
+}

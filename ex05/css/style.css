@@ -1,0 +1,41 @@
+.company-name {
+    color: #c2185b;
+    font-size: 55px;
+    text-align: center;
+    margin-left: 150px;
+}
+
+.flower-img {
+    float: left;
+}
+
+.section-title {
+    background-color: #ffc0cb;
+    display: inline-block;
+    padding: 12px;
+    margin-bottom: 5px;
+}
+
+ul {
+    font-size: 25px;
+    margin-left: 395px;
+}
+
+.list-square {
+    list-style: square;
+}
+
+.list-circle {
+    list-style: circle;
+}
+
+footer {
+    clear: both;
+}
+
+.copyright {
+    color: #0000ee;
+    font-size: 21px;
+    text-decoration: underline;
+    margin-left: 275px;
+}

@@ -1,0 +1,50 @@
+body {
+    background-color: #7ec8e3;
+}
+
+.container {
+    background-color: #ffffff;
+    margin: 25px;
+    padding: 35px;
+    border-radius: 10px;
+}
+
+.title {
+    color: #0b3d5c;
+    font-size: 41px;
+    text-align: center;
+}
+
+.intro {
+    background-color: #0b3d5c;
+    border-radius: 10px;
+    margin: 7px;
+    padding: 0.5px;
+}
+
+.intro p {
+    font-size: 29px;
+    font-style: italic;
+    color: white;
+    margin-left: 25px;
+}
+
+.main-img {
+    float: right;
+    margin: 0 7px;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+.content {
+    font-size: 25px;
+    text-align: justify;
+}
+
+.drop-cap {
+    float: left;
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 40px;
+    color: #0b3d5c;
+}
